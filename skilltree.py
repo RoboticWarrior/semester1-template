@@ -24,6 +24,13 @@ class SkillTree:
     def __init__(self):
         self.root = None
 
+    def skills_at_level(self, level):
+        #print skills at level
+        if self.root is not None:
+            #walk down the path to find levels
+            pass
+        pass
+
     def unlock(self, level_required):
         """Insert a new ability, keyed by the player level required to unlock it."""
         if self.root is None:
